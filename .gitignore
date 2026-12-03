@@ -1,0 +1,32 @@
+# KiCad local settings and cache
+*.kicad_prl
+*.kicad_prl.*
+_autosave-*
+fp-info-cache
+*.lck
+
+# KiCad backup and recovery files
+.history/
+_restore_backup_*
+*-backups/
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.kicad_sch.bck
+*.kicad_pcb.bck
+*.tmp
+
+# KiCad plugin temporary logs and check reports
+*_missing3Dmodels.txt
+*_log_missing3Dmodels.txt
+*.log
+erc.rpt
+drc.rpt
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
